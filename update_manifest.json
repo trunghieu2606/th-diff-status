@@ -1,0 +1,15 @@
+{
+  "payload": {
+    "app": "TH_TECHDIFF",
+    "version": "v12.1",
+    "filename": "TH_Diff_Studio.exe",
+    "sha256": "98dac5fa8a62934b11d1b665b3a2784724e76be7c82c5fdf1ab7ad0b75e25d24",
+    "size": 57412176,
+    "released_at": "28/12/2026 14:27:38",
+    "notes": "- Tích hợp tự động cập nhật phiên bản trực tuyến qua GitHub Releases (HTTPS) cho các máy ngoài mạng LAN, xác thực Ed25519 + SHA-256.\n- Hỗ trợ phát hành song song 1 chạm lên cả thư mục mạng LAN nội bộ và GitHub Releases ngay tại Tab 5 của Admin Keygen.\n- Dùng chung kho trunghieu2606/th-diff-status và GitHub Token giữa tính năng Thu hồi bản quyền & Cập nhật phiên bản.",
+    "mandatory": false,
+    "issuer": "TRUNG HIEU",
+    "download_url": "https://github.com/trunghieu2606/th-diff-status/releases/download/v12.1/TH_Diff_Studio.exe"
+  },
+  "signature": "N2EFcOSxBTJLZTjE8uZHNJbVP3IfdJXy2hPFuBWm40Gliyp38uzQE4fkMWNyOAMvFRDiQDOqaSYschlNSzQIBg"
+}
