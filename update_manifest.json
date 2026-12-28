@@ -1,15 +1,15 @@
 {
   "payload": {
     "app": "TH_TECHDIFF",
-    "version": "v12.1",
+    "version": "v12.2",
     "filename": "TH_Diff_Studio.exe",
-    "sha256": "98dac5fa8a62934b11d1b665b3a2784724e76be7c82c5fdf1ab7ad0b75e25d24",
-    "size": 57412176,
-    "released_at": "28/12/2026 14:27:38",
-    "notes": "- Tích hợp tự động cập nhật phiên bản trực tuyến qua GitHub Releases (HTTPS) cho các máy ngoài mạng LAN, xác thực Ed25519 + SHA-256.\n- Hỗ trợ phát hành song song 1 chạm lên cả thư mục mạng LAN nội bộ và GitHub Releases ngay tại Tab 5 của Admin Keygen.\n- Dùng chung kho trunghieu2606/th-diff-status và GitHub Token giữa tính năng Thu hồi bản quyền & Cập nhật phiên bản.",
+    "sha256": "aaac6cc98164410944ab35c1bf07a805f92fa3cf359e2c024652f68e4b22b5b8",
+    "size": 57417023,
+    "released_at": "28/12/2026 15:26:58",
+    "notes": "- Nâng cấp đọc danh sách thu hồi & bản cập nhật tức thì qua GitHub REST API (kèm ETag 304 tiết kiệm băng thông, bỏ độ trễ cache 5 phút của Raw CDN).\n- Tự động dự phòng chuyển sang GitHub Raw CDN nếu API chạm giới hạn truy cập, hiển thị chi tiết trạng thái / lỗi kết nối HTTPS trong hộp thoại Bản quyền.\n- Bổ sung luồng kiểm tra thu hồi bản quyền định kỳ mỗi 2 phút ngay khi ứng dụng đang mở (tự khóa tức thì không cần chờ tắt app).",
     "mandatory": false,
     "issuer": "TRUNG HIEU",
-    "download_url": "https://github.com/trunghieu2606/th-diff-status/releases/download/v12.1/TH_Diff_Studio.exe"
+    "download_url": "https://github.com/trunghieu2606/th-diff-status/releases/download/v12.2/TH_Diff_Studio.exe"
   },
-  "signature": "N2EFcOSxBTJLZTjE8uZHNJbVP3IfdJXy2hPFuBWm40Gliyp38uzQE4fkMWNyOAMvFRDiQDOqaSYschlNSzQIBg"
+  "signature": "WImCT5o2E0H0mlxTikPc__CUmTL98G2g9ELRCSq9lWChz3anJ4ByV8LhNeH3GlVDQQ5W8LAFRw_2uaf9rSO6Cw"
 }
