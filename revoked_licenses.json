@@ -1,1 +1,12 @@
-{}
+{
+  "payload": {
+    "app": "TH_TECHDIFF",
+    "v": 1,
+    "updated_at": "28/12/2026 14:22:20",
+    "seq": 1798442540,
+    "revoked_lids": [],
+    "revoked_toks": [],
+    "revoked_mids": []
+  },
+  "signature": "Ztf0wAOxeS6OVElOMkjMRMXZM8VznIfCukNps_y8gOUE7izVFhPfMpg8W8Ig_KYE-jPLYnorXi-yJL-AxwOJBQ"
+}
