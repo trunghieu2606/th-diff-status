@@ -2,15 +2,11 @@
   "payload": {
     "app": "TH_TECHDIFF",
     "v": 1,
-    "updated_at": "28/12/2026 14:49:46",
-    "seq": 1798444186,
-    "revoked_lids": [
-      "6edc2b7a98568fd7"
-    ],
-    "revoked_toks": [
-      "df13b91980774bb8"
-    ],
+    "updated_at": "28/12/2026 15:07:32",
+    "seq": 1798445252,
+    "revoked_lids": [],
+    "revoked_toks": [],
     "revoked_mids": []
   },
-  "signature": "7s-gHpgLhyh0ncI2H95639KYLWZMJjXEuy5jA2POdz8kV6rhc6BRMr-SAI7dvc_M8-vzP_EMaveMV1Wv3y1TAw"
+  "signature": "AfUs1oHJTlsyzDzIg-Y1onOQQ-pcCrkF_iYcKuTIls9hAVluIk9U6w3ioBco820x4rRL5Ms80TqrLz9bbQYNBg"
 }
