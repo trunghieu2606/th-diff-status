@@ -1,15 +1,15 @@
 {
   "payload": {
     "app": "TH_TECHDIFF",
-    "version": "v12.2.1",
+    "version": "v12.3",
     "filename": "TH_Diff_Studio.exe",
-    "sha256": "89461c2e1c027bdca21730111c34694025b64018c832dce5b451650c2bad27a8",
-    "size": 57419615,
-    "released_at": "28/12/2026 16:04:56",
+    "sha256": "3a03f5732d1cf5489585154986132af831185e274e5fb8aabdc6c947a68ca6e1",
+    "size": 57419045,
+    "released_at": "29/12/2026 08:12:17",
     "notes": "- Nâng cấp đọc danh sách thu hồi & bản cập nhật tức thì qua GitHub REST API (kèm ETag 304 tiết kiệm băng thông, bỏ độ trễ cache 5 phút của Raw CDN).\n- Tự động dự phòng chuyển sang GitHub Raw CDN nếu API chạm giới hạn truy cập, hiển thị chi tiết trạng thái / lỗi kết nối HTTPS trong hộp thoại Bản quyền.\n- Bổ sung luồng kiểm tra thu hồi bản quyền định kỳ mỗi 2 phút ngay khi ứng dụng đang mở (tự khóa tức thì không cần chờ tắt app).",
     "mandatory": false,
     "issuer": "TRUNG HIEU",
-    "download_url": "https://github.com/trunghieu2606/th-diff-status/releases/download/v12.2.1/TH_Diff_Studio.exe"
+    "download_url": "https://github.com/trunghieu2606/th-diff-status/releases/download/v12.3/TH_Diff_Studio.exe"
   },
-  "signature": "vAZmZYv_Om41csI1h4CMqoK2hE_qrpvtF-4kCKcZfKzLtt-Hul3kjk5YKfRlmBxYF9Y3Gorzhx7Zoz-UPcBJAg"
+  "signature": "jEHWqeW1pKTvgCHoi3wQT-rag-Gu8j5muxpKnjdxFTnHPs0plpFwPxCd7EjWsMik0GX808KQDnSbZXxODFh3DQ"
 }
